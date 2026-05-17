@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>个人简历</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: "Microsoft YaHei", sans-serif; background: #f5f5f5; color: #333; line-height: 1.6; }
+    .container { max-width: 800px; margin: 40px auto; background: #fff; border-radius: 8px; box-shadow: 0 2px 12px rgba(0,0,0,0.1); overflow: hidden; }
+    .header { background: linear-gradient(135deg, #2c3e50, #3498db); color: #fff; padding: 40px; text-align: center; }
+    .header h1 { font-size: 2em; margin-bottom: 8px; }
+    .header p { font-size: 1.1em; opacity: 0.9; }
+    .section { padding: 30px 40px; border-bottom: 1px solid #eee; }
+    .section:last-child { border-bottom: none; }
+    .section h2 { font-size: 1.3em; color: #2c3e50; border-left: 4px solid #3498db; padding-left: 12px; margin-bottom: 20px; }
+    .info-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px 30px; }
+    .info-grid span { color: #666; }
+    .info-grid strong { color: #333; }
+    .tags { display: flex; flex-wrap: wrap; gap: 8px; }
+    .tag { background: #ecf0f1; color: #2c3e50; padding: 4px 14px; border-radius: 20px; font-size: 0.9em; }
+    .exp-item { margin-bottom: 20px; }
+    .exp-item:last-child { margin-bottom: 0; }
+    .exp-item h3 { font-size: 1.05em; color: #2c3e50; }
+    .exp-item .time { color: #999; font-size: 0.9em; }
+    .exp-item p { margin-top: 6px; color: #555; }
+    .edu-item { margin-bottom: 12px; }
+    .edu-item:last-child { margin-bottom: 0; }
+    .edu-item h3 { font-size: 1.05em; color: #2c3e50; }
+    .edu-item .time { color: #999; font-size: 0.9em; }
+    @media (max-width: 600px) {
+      .container { margin: 10px; }
+      .section { padding: 20px; }
+      .info-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <h1>张三</h1>
+      <p>前端开发工程师</p>
+    </div>
+
+    <div class="section">
+      <h2>基本信息</h2>
+      <div class="info-grid">
+        <div><span>手机：</span><strong>138-0000-0000</strong></div>
+        <div><span>邮箱：</span><strong>zhangsan@email.com</strong></div>
+        <div><span>城市：</span><strong>北京</strong></div>
+        <div><span>学历：</span><strong>本科</strong></div>
+      </div>
+    </div>
+
+    <div class="section">
+      <h2>专业技能</h2>
+      <div class="tags">
+        <span class="tag">HTML / CSS</span>
+        <span class="tag">JavaScript</span>
+        <span class="tag">Vue.js</span>
+        <span class="tag">React</span>
+        <span class="tag">Node.js</span>
+        <span class="tag">TypeScript</span>
+        <span class="tag">Git</span>
+        <span class="tag">Webpack</span>
+      </div>
+    </div>
+
+    <div class="section">
+      <h2>工作经历</h2>
+      <div class="exp-item">
+        <h3>某某科技有限公司 — 前端开发工程师</h3>
+        <div class="time">2022.06 - 至今</div>
+        <p>负责公司核心产品的前端开发与维护，参与技术方案设计，优化页面性能与用户体验。</p>
+      </div>
+      <div class="exp-item">
+        <h3>某某互联网公司 — 初级前端工程师</h3>
+        <div class="time">2020.07 - 2022.05</div>
+        <p>参与电商平台前端开发，使用 Vue.js 完成多个业务模块，与后端协作推进项目上线。</p>
+      </div>
+    </div>
+
+    <div class="section">
+      <h2>教育背景</h2>
+      <div class="edu-item">
+        <h3>某某大学 — 计算机科学与技术</h3>
+        <div class="time">2016.09 - 2020.06</div>
+      </div>
+    </div>
+
+    <div class="section">
+      <h2>自我评价</h2>
+      <p>热爱前端技术，具备良好的编码习惯和团队协作能力。关注用户体验，善于学习和应用新技术，期待在更具挑战的团队中成长。</p>
+    </div>
+  </div>
+</body>
+</html>
